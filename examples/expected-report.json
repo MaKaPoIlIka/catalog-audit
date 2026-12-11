@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "row_count": 6,
+  "valid_rows": 2,
+  "unique_skus": 4,
+  "issue_count": 4,
+  "price_range": {
+    "min": "3.25",
+    "max": "12.50"
+  },
+  "issues": [
+    {
+      "row": 3,
+      "code": "DUPLICATE_SKU",
+      "column": "SKU",
+      "value": "002"
+    },
+    {
+      "row": 4,
+      "code": "DUPLICATE_SKU",
+      "column": "SKU",
+      "value": "002"
+    },
+    {
+      "row": 5,
+      "code": "INVALID_PRICE",
+      "column": "Price",
+      "value": "ask"
+    },
+    {
+      "row": 6,
+      "code": "EMPTY_SKU",
+      "column": "SKU",
+      "value": ""
+    }
+  ]
+}
